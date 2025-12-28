@@ -1,0 +1,20 @@
+.card-img-top{
+	object-fit: contain;
+	height: 200px;
+}
+.card-body h5{
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.text-success{
+	font-weight: bold;
+}
+h6 i {
+	margin: 5px;
+}
+.rating-star{
+	color: gold;
+	font-size: 15px;
+	-webkit-text-stroke: 1px #000;
+}
